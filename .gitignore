@@ -1,1 +1,56 @@
+# ============================================================
+# .gitignore — PacCafe Data Pipeline
+# ============================================================
+
+# ── SECRETS & CONFIG ─────────────────────────────────────────
 .env
+*.json
+!package.json
+# Kecualikan credentials Google secara eksplisit
+sacred-woods-499006-r4-7439ea844d15.json
+
+# ── PYTHON ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ── VIRTUAL ENVIRONMENT ───────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── JUPYTER NOTEBOOK ─────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── LOGS & OUTPUT ────────────────────────────────────────────
+*.log
+logs/
+error_dumps/
+
+# ── OS FILES ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / EDITOR ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── DOCKER ───────────────────────────────────────────────────
+# Volume data docker tidak perlu di-commit
+source-volume/
+staging-volume/
+warehouse-volume/
+log-volume/
+minio_volume/

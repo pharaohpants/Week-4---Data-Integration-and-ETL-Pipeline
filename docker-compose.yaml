@@ -1,7 +1,7 @@
 services:
   source_db:
     image: postgres:16
-    container_name: source_db
+    container_name: source_db_week4
     restart: always
     environment:
       - POSTGRES_DB=${SRC_POSTGRES_DB}
@@ -17,7 +17,7 @@ services:
 
   staging_db:
     image: postgres:16
-    container_name: staging_db
+    container_name: staging_db_week4
     restart: always
     environment:
       - POSTGRES_DB=${STG_POSTGRES_DB}
@@ -27,13 +27,13 @@ services:
       - ${STG_POSTGRES_PORT}:5432
     volumes:
       - ./staging_data:/docker-entrypoint-initdb.d
-      - staging-volume:/var/lib/postgresql/data
+      - staging-volume:/var/lib/postgresql/datadocke
     networks:
       - mentoring-networks
 
   warehouse_db:
     image: postgres:16
-    container_name: warehouse_db
+    container_name: warehouse_db_week4
     restart: always
     environment:
       - POSTGRES_DB=${WH_POSTGRES_DB}
@@ -49,7 +49,7 @@ services:
 
   log_db:
     image: postgres:16
-    container_name: log_db
+    container_name: log_db_week4
     restart: always
     environment:
       - POSTGRES_DB=${LOG_POSTGRES_DB}
@@ -65,7 +65,7 @@ services:
 
   minio:
     image: minio/minio:latest
-    container_name: minio-container
+    container_name: minio-container-week4
     restart: always
     environment:
       MINIO_ROOT_USER: "${MINIO_ACCESS_KEY}"

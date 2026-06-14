@@ -1,0 +1,17 @@
+# ── DATABASE ─────────────────────────────────────────────────
+psycopg2-binary
+
+# ── DATA MANIPULATION ────────────────────────────────────────
+pandas
+
+# ── GOOGLE SHEETS API ────────────────────────────────────────
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# ── MINIO (Object Storage) ───────────────────────────────────
+minio
+
+# ── ENVIRONMENT VARIABLES ────────────────────────────────────
+python-dotenv
